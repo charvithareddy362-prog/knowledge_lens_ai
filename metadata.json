@@ -1,0 +1,6 @@
+{
+  "name": "KnowledgeLens AI",
+  "description": "Retrieval-Augmented Generation (RAG) workspace for uploading PDF documents and asking grounded questions with page-level source citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
